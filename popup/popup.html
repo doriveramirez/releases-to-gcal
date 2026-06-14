@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Releases → Google Calendar</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1 id="popup-title">Google Calendar</h1>
+        <p id="subtitle">Loading…</p>
+      </header>
+
+      <section id="state-message" class="state-message hidden"></section>
+
+      <section id="releases-section" class="hidden">
+        <div class="toolbar">
+          <button id="select-all" type="button" class="link-button"></button>
+          <button id="select-none" type="button" class="link-button"></button>
+        </div>
+        <ul id="release-list" class="release-list"></ul>
+      </section>
+
+      <section id="episodes-section" class="hidden">
+        <button id="add-all-episodes" type="button" class="secondary-button"></button>
+      </section>
+
+      <footer class="footer">
+        <button id="add-button" type="button" class="primary-button" disabled></button>
+      </footer>
+    </main>
+
+    <script src="../lib/i18n.js"></script>
+    <script src="../lib/calendar.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

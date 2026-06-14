@@ -1,0 +1,195 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 360px;
+  background: #f8f9fb;
+  color: #1f1f1f;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.header p {
+  margin: 4px 0 0;
+  color: #5f6368;
+  font-size: 0.875rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.state-message {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #fff3cd;
+  color: #7a5b00;
+  font-size: 0.875rem;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.link-button {
+  border: 0;
+  background: none;
+  color: #1a73e8;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+
+.release-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 240px;
+  overflow: auto;
+}
+
+.release-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 10px 12px;
+  border: 1px solid #dadce0;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.release-item input {
+  margin-top: 3px;
+}
+
+.release-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.release-type {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.release-date {
+  color: #5f6368;
+  font-size: 0.82rem;
+}
+
+.release-badge {
+  align-self: flex-start;
+  margin-top: 2px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: #fce8e6;
+  color: #c5221f;
+  font-size: 0.72rem;
+}
+
+.settings {
+  display: grid;
+  gap: 10px;
+}
+
+.field {
+  display: grid;
+  gap: 4px;
+  font-size: 0.82rem;
+}
+
+.field select,
+.field input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  font: inherit;
+  background: #fff;
+}
+
+.footer {
+  margin-top: 4px;
+  display: grid;
+  gap: 8px;
+}
+
+.secondary-button {
+  width: 100%;
+  border: 1px solid #1a73e8;
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: #fff;
+  color: #1a73e8;
+  font: 600 0.92rem/1.2 inherit;
+  cursor: pointer;
+}
+
+.secondary-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.primary-button {
+  width: 100%;
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: #1a73e8;
+  color: #fff;
+  font: 600 0.92rem/1.2 inherit;
+  cursor: pointer;
+}
+
+.primary-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #202124;
+    color: #e8eaed;
+  }
+
+  .header p,
+  .release-date {
+    color: #9aa0a6;
+  }
+
+  .release-item,
+  .field select,
+  .field input {
+    background: #303134;
+    border-color: #5f6368;
+    color: #e8eaed;
+  }
+
+  .state-message {
+    background: #3c2f05;
+    color: #fdd663;
+  }
+}

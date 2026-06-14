@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Releases.com → Google Calendar",
+  "version": "2.0.2",
+  "description": "Add releases.com dates to Google Calendar with air times and episode support.",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": [
+    "https://www.releases.com/*",
+    "https://api.tvmaze.com/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Add to Google Calendar",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.releases.com/*"],
+      "js": [
+        "lib/i18n.js",
+        "lib/parser.js",
+        "lib/time-lookup.js",
+        "lib/calendar.js",
+        "content/content.js"
+      ],
+      "css": ["content/content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

@@ -1,0 +1,32 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local install helpers (keep out of public repo)
+scripts/install-chrome*
+scripts/install-*
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Build / temp
+*.log
+*.zip
+dist/
+build/
+.cache/
+
+# Python (if used locally)
+__pycache__/
+*.pyc
+.venv/
+venv/

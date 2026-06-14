@@ -1,0 +1,181 @@
+.releases-to-gcal-btn-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+}
+
+.releases-to-gcal-btn-group--compact {
+  margin: 0;
+  gap: 0.35rem;
+}
+
+.releases-to-gcal-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.55rem 0.9rem;
+  border: 0;
+  border-radius: 999px;
+  background: #1a73e8;
+  color: #fff;
+  font: 600 0.82rem/1.2 system-ui, -apple-system, "Segoe UI", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+.releases-to-gcal-btn--compact {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: 10px;
+  flex: 0 0 auto;
+}
+
+.releases-to-gcal-btn:hover {
+  background: #1558b0;
+}
+
+.releases-to-gcal-btn:active {
+  transform: translateY(1px);
+}
+
+.releases-to-gcal-btn-icon {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.releases-to-gcal-btn-label {
+  white-space: nowrap;
+}
+
+.releases-to-gcal-btn--compact.releases-to-gcal-btn--episodes {
+  background: #5b4fc7;
+}
+
+.releases-to-gcal-btn--compact.releases-to-gcal-btn--episodes:hover {
+  background: #4a41a8;
+}
+
+.RWPCC-CalendarItems-CardControl-Actions .releases-to-gcal-btn-group--compact {
+  align-items: center;
+}
+
+.releases-to-gcal-panel {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.releases-to-gcal-panel-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.releases-to-gcal-panel-card {
+  position: relative;
+  z-index: 1;
+  width: min(420px, calc(100vw - 24px));
+  max-height: calc(100vh - 24px);
+  overflow: auto;
+  margin: 12px auto;
+  padding: 16px;
+  border-radius: 16px;
+  background: #fff;
+  color: #1f1f1f;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.24);
+}
+
+.releases-to-gcal-panel-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.releases-to-gcal-panel-header h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.releases-to-gcal-panel-header p,
+.releases-to-gcal-panel-title {
+  margin: 4px 0 0;
+  color: #5f6368;
+  font-size: 0.875rem;
+}
+
+.releases-to-gcal-close {
+  border: 0;
+  background: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  color: #5f6368;
+}
+
+.releases-to-gcal-list {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.releases-to-gcal-list-item label {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 10px 12px;
+  border: 1px solid #dadce0;
+  border-radius: 12px;
+}
+
+.releases-to-gcal-list-item strong {
+  display: block;
+}
+
+.releases-to-gcal-list-item small {
+  color: #5f6368;
+}
+
+.releases-to-gcal-status,
+.releases-to-gcal-note {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.82rem;
+}
+
+.releases-to-gcal-status {
+  background: #fef7e0;
+  color: #7a5b00;
+}
+
+.releases-to-gcal-note {
+  background: #e8f0fe;
+  color: #174ea6;
+}
+
+.releases-to-gcal-footer {
+  display: flex;
+  justify-content: stretch;
+}
+
+.releases-to-gcal-submit {
+  width: 100%;
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: #1a73e8;
+  color: #fff;
+  font: 600 0.92rem/1.2 inherit;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none !important;
+}
